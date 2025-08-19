@@ -2,6 +2,12 @@
 
 This project is a Streamlit-based prototype for pattern-based object detection in aerial or satellite imagery. It allows users to upload a "pattern" (support) image and a "query" (scene) image, annotate the pattern, and then detect similar objects in the query image using advanced segmentation and embedding techniques.
 
+
+the model used is 
+
+https://github.com/facebookresearch/segment-anything
+
+
 ## Features
 
 - **Image Upload:** Upload both a pattern image (object of interest) and a query image (scene to search).
